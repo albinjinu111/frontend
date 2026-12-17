@@ -23,3 +23,4 @@ Built with React 18 and Vite. Backend (ASP.NET Core Web API + SQL Server) is not
 
 `vite.config.js` proxies `/api` to `https://localhost:7000`; change the port to match your ASP.NET Core project.
 Replace `PROVIDERS` in `src/data.js` with a `fetch("/api/providers")` call, and send bookings to `POST /api/bookings`.
+# frontend
